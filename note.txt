@@ -1,0 +1,36 @@
+pip install pipenv
+pipenv install django
+pipenv shell
+django-admin startproject app_name .
+python manage.py runserver
+pip install djangorestframwork
+python manage.py startapp playground
+add plauground in setting of app_name
+create launch.json pour executer plus facilement
+python -m pip install django-debug-toolbar
+add 'debug_toolbar' as app on settting ensuite aller dans la doc
+ python manage.py makemigrations thne python manage.py migrate
+    class Meta:
+        db_table = "store_customers"
+        indexes = [
+            models.Index(fields=['last_name','first_name'])
+        ]
+Supprimez une migration python manage.py migrate shop 0002 ensuite supprimez le 0003
+ensuite appliquer la migration
+configurer sa propre base de données après avoir installer postgres ql
+python manage.py makemigrations shop --empty ensuite parametrez ça
+pip install pillow
+python manage.py createsuperuser
+import signal in apps.py
+add stripe 
+pip install python-dotenv
+pip3 install stripe
+ngrok pour le webhook
+ngrok authtoken 31KLKuVnyn2I5Zc4exrqaEoxU3X_2sPzcCU5SZCdSVD5kk2SB
+ngrok http 8000
+allow host *
+railway for postgres ql
+pip install psycopg2-binary
+pip install gunicorn
+pip freeze > requirements.txt
+bash git
